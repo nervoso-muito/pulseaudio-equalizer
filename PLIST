@@ -1,0 +1,35 @@
+@comment $NetBSD$
+bin/pulseaudio-equalizer
+bin/pulseaudio-equalizer-gtk
+${PYSITELIB}/pulseeq/__init__.py
+${PYSITELIB}/pulseeq/constants.py
+${PYSITELIB}/pulseeq/equalizer.py
+share/applications/com.github.pulseaudio-equalizer-ladspa.Equalizer.desktop
+share/pulseaudio-equalizer-ladspa/com.github.pulseaudio-equalizer-ladspa.Equalizer.gresource
+share/pulseaudio-equalizer-ladspa/presets/Bass Boost.preset
+share/pulseaudio-equalizer-ladspa/presets/Big Bass Boost.preset
+share/pulseaudio-equalizer-ladspa/presets/Boosted.preset
+share/pulseaudio-equalizer-ladspa/presets/Bose QuietComfort 35.preset
+share/pulseaudio-equalizer-ladspa/presets/Classical.preset
+share/pulseaudio-equalizer-ladspa/presets/Club.preset
+share/pulseaudio-equalizer-ladspa/presets/Dance.preset
+share/pulseaudio-equalizer-ladspa/presets/Flat.preset
+share/pulseaudio-equalizer-ladspa/presets/Full Bass & Treble.preset
+share/pulseaudio-equalizer-ladspa/presets/Full Bass.preset
+share/pulseaudio-equalizer-ladspa/presets/Full Treble.preset
+share/pulseaudio-equalizer-ladspa/presets/Headphones.preset
+share/pulseaudio-equalizer-ladspa/presets/Laptop.preset
+share/pulseaudio-equalizer-ladspa/presets/Large Hall.preset
+share/pulseaudio-equalizer-ladspa/presets/Live.preset
+share/pulseaudio-equalizer-ladspa/presets/Party.preset
+share/pulseaudio-equalizer-ladspa/presets/Perfect EQ.preset
+share/pulseaudio-equalizer-ladspa/presets/Pop.preset
+share/pulseaudio-equalizer-ladspa/presets/Reggae.preset
+share/pulseaudio-equalizer-ladspa/presets/Rock.preset
+share/pulseaudio-equalizer-ladspa/presets/Ska.preset
+share/pulseaudio-equalizer-ladspa/presets/Soft Rock.preset
+share/pulseaudio-equalizer-ladspa/presets/Soft.preset
+share/pulseaudio-equalizer-ladspa/presets/Super Bass Boost.preset
+share/pulseaudio-equalizer-ladspa/presets/Techno.preset
+share/pulseaudio-equalizer-ladspa/presets/jjo-sony-MDR-V300.preset
+@pkgdir share/examples/rc.d

@@ -1,0 +1,17 @@
+# pkgsrc build artifacts
+work
+work.*
+.work*
+.destdir
+*.core
+*.orig
+*.rej
+*.bak
+
+# CVS metadata -- the master copy of this package lives in a CVS tree
+CVS/
+.cvsignore
+
+# editor and OS noise
+*~
+.DS_Store

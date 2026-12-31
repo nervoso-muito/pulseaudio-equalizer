@@ -1,0 +1,6 @@
+$NetBSD$
+
+BLAKE2s (equalizer-3.0.2.tar.gz) = bc1d04ba39bd51e32863658562b1eda2f39342067f5ca0f4d3cc6de13f9d08e2
+SHA512 (equalizer-3.0.2.tar.gz) = a916d55f02002de3f0053b0bf1e6f2315e517caa42d6b1e5d19268d895376d990a793d73f52e0050e44b391d61c190c3be23ccf31cef018521740c6cc0a728e0
+Size (equalizer-3.0.2.tar.gz) = 36168 bytes
+SHA1 (patch-bin_pulseaudio-equalizer.in) = fb86de9b378b5e6280888e1f3e86c017bebbaa92
