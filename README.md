@@ -1,5 +1,3 @@
-# pulseaudio-equalizer
-
 TODO: Adjust the following lines from README.md
 
 # pulseaudio-equalizer-ladspa
@@ -23,8 +21,3 @@ This equalizer clearly is more potent than the (deprecated ?), optional one from
 
 
 ...
-
-Built for NetBSD with pkgsrc. Drop this directory into your
-pkgsrc tree as `mate/pulseaudio-equalizer` and run `make install`.
-
-<!-- everything below is preserved across regeneration -->
